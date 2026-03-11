@@ -20,8 +20,8 @@ import { LinkPreset } from "./types/config";
 const SITE_LANG = "zh_CN"; // 语言代码，例如：'en', 'zh_CN', 'ja' 等。
 
 export const siteConfig: SiteConfig = {
-	title: "微雨问海棠",
-	subtitle: "随笔、笔记、碎碎念",
+	title: "大别知管家",
+	subtitle: "知识产权服务平台",
 
 	lang: SITE_LANG,
 
@@ -44,7 +44,7 @@ export const siteConfig: SiteConfig = {
 	// 顶栏标题配置
 	navbarTitle: {
 		// 顶栏标题文本
-		text: "微雨问海棠",
+		text: "知擎助农服务团队",
 		// 顶栏标题图标路径，默认使用 public/assets/home/home.png
 		icon: "assets/home/home.png",
 	},
@@ -133,13 +133,12 @@ export const siteConfig: SiteConfig = {
 
 		homeText: {
 			enable: true, // 在主页显示自定义文本
-			title: "Beautiful Mizuki!", // 主页横幅主标题
+			title: "大别知管家 擎动新农人", // 主页横幅主标题
 
 			subtitle: [
-				"A Showcase Demo Site",
-				"Carousel Highlight: Innovation",
-				"Carousel Focus: User Experience",
-				"Carousel Spot: Core Advantages",
+				"知护大别，兴农致远",
+				"送法到田埂，知产护农根",
+				"知产助农，科创兴农，品牌强农",
 			],
 			typewriter: {
 				enable: true, // 启用副标题打字机效果
@@ -294,8 +293,8 @@ export const navBarConfig: NavBarConfig = {
 
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.webp", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
-	name: "微雨问海棠",
-	bio: "The world is big, you have to go and see",
+	name: "知识产权保护中心",
+	bio: "致力于知识产权保护与宣传，推动创新文化发展",
 	typewriter: {
 		enable: true, // 启用个人简介打字机效果
 		speed: 80, // 打字速度（毫秒）
@@ -350,8 +349,8 @@ export const commentConfig: CommentConfig = {
 };
 
 export const announcementConfig: AnnouncementConfig = {
-	title: "公告", // 公告标题
-	content: "欢迎来到我的博客！这是一个示例公告。", // 公告内容
+	title: "重要公告", // 公告标题
+	content: "欢迎访问知识产权保护宣传网站！了解知识产权保护的重要性，共同维护创新环境。", // 公告内容
 	closable: true, // 允许用户关闭公告
 	link: {
 		enable: true, // 启用链接
@@ -362,7 +361,7 @@ export const announcementConfig: AnnouncementConfig = {
 };
 
 export const musicPlayerConfig: MusicPlayerConfig = {
-	enable: true, // 启用音乐播放器功能
+	enable: false, // 启用音乐播放器功能
 };
 
 export const footerConfig: FooterConfig = {
@@ -527,12 +526,12 @@ export const pioConfig: import("./types/config").PioConfig = {
 	mode: "draggable", // 默认为可拖拽模式
 	hiddenOnMobile: true, // 默认在移动设备上隐藏
 	dialog: {
-		welcome: "欢迎来到 Mizuki 网站！", // 欢迎词
-		touch: ["你在做什么？", "别碰我！", "变态！", "不要这样欺负我！"], // 触摸提示
+		welcome: "欢迎来到知识产权保护宣传网站！", // 欢迎词
+		touch: ["知识产权需要您的关注", "让我们一起保护创新", "尊重知识产权，从我做起"], // 触摸提示
 		home: "点击这里返回首页！", // 首页提示
-		skin: ["想看看我的新衣服吗？", "新衣服很好看~"], // 换装提示
-		close: "QWQ 下次再见~", // 关闭提示
-		link: "https://github.com/captain-ht/Mizuki", // 关于链接
+		skin: ["了解知识产权保护的重要性", "保护知识产权，促进创新"], // 换装提示
+		close: "感谢您的关注，再见！", // 关闭提示
+		link: "https://www.cnipa.gov.cn/", // 关于链接
 	},
 };
 
