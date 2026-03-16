@@ -20,8 +20,8 @@ import { LinkPreset } from "./types/config";
 const SITE_LANG = "zh_CN"; // 语言代码，例如：'en', 'zh_CN', 'ja' 等。
 
 export const siteConfig: SiteConfig = {
-	title: "大别知管家",
-	subtitle: "知识产权服务平台",
+	title: "知管家",
+	subtitle: "特色农产业专利商业化服务平台",
 
 	lang: SITE_LANG,
 
@@ -133,12 +133,12 @@ export const siteConfig: SiteConfig = {
 
 		homeText: {
 			enable: true, // 在主页显示自定义文本
-			title: "大别知管家 擎动新农人", // 主页横幅主标题
+			title: "专利变现，非遗焕颜", // 主页横幅主标题
 
 			subtitle: [
-				"知护大别，兴农致远",
-				"送法到田埂，知产护农根",
-				"知产助农，科创兴农，品牌强农",
+				"每一份劳动都值得被记录，每一个匠心都值得被守护",
+				"知产兴农路，专利富乡村",
+				"送法到田埂，知产护农耕",
 			],
 			typewriter: {
 				enable: true, // 启用副标题打字机效果
@@ -293,8 +293,8 @@ export const navBarConfig: NavBarConfig = {
 
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar1.webp", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
-	name: "知识产权保护中心",
-	bio: "致力于知识产权保护与宣传，推动创新文化发展",
+	name: "知擎服务团队",
+	bio: "致力于特色农产业专利商业化运营服务",
 	typewriter: {
 		enable: true, // 启用个人简介打字机效果
 		speed: 80, // 打字速度（毫秒）
@@ -349,15 +349,31 @@ export const commentConfig: CommentConfig = {
 };
 
 export const announcementConfig: AnnouncementConfig = {
-	title: "重要公告", // 公告标题
-	content: "欢迎访问知识产权保护宣传网站！了解知识产权保护的重要性，共同维护创新环境。", // 公告内容
-	closable: true, // 允许用户关闭公告
-	link: {
-		enable: true, // 启用链接
-		text: "了解更多", // 链接文本
-		url: "/about/", // 链接 URL
-		external: false, // 内部链接
-	},
+	serviceTitle: "服务体系",
+	serviceIntro:
+		"聚焦特色农产业，提供专利孵化、成果转化、维权保护、公益普法一站式知识产权服务。",
+	serviceItems: [
+		{
+			icon: "material-symbols:lightbulb-outline",
+			name: "专利孵化",
+			desc: "工艺拆解、专利评估、实验验证与标准化建设",
+			link: "/services/#patent-incubation",
+		},
+		{
+			icon: "material-symbols:sync-alt",
+			name: "成果转化",
+			desc: "成果梳理、需求匹配、交易撮合与落地跟踪",
+			link: "/services/#result-transfer",
+		},
+		{
+			icon: "material-symbols:gavel",
+			name: "维权保护",
+			desc: "侵权预警、证据固化、合同审查与合规治理",
+			link: "/services/#protection-legal",
+		},
+	],
+	serviceActionText: "了解服务详情",
+	serviceActionLink: "/services/",
 };
 
 export const musicPlayerConfig: MusicPlayerConfig = {
